@@ -24,26 +24,26 @@ To identify the entities and concepts that are expected we defined a number of c
 
    _Example: What is the difference between input flows and output flows of dry mass for all activities globally in year 2020 under the Business-as-Usual scenario?_
 
-* **C_Q4** Is the flow-object `F` a determining flow for any activity `A` ?
+* **C_Q5)** Is the flow-object `F` a determining flow for any activity `A` ?
 
    _Example: Is this electricity production a determining flow for any activity?_
-   _Note:_ **C_Q4** is an instance of **C_Q3**_
+   _Note:_ **C_Q5** is an instance of **C_Q3**_
 
 
-* **C_Q5)** What is the amount of flow-object `F` emitted as output during the time period `T` ?
+* **C_Q6)** What is the amount of flow-object `F` emitted as output during the time period `T` ?
 
    _Example: What is the amount of the emission of landfill gas during 2019?_
-   _Note:_ **C_Q5** is an instance of **C_Q2**_
+   _Note:_ **C_Q6** is an instance of **C_Q2**_
 
 
-* **C_Q6)** How is the flow-object `F` quantified / Which units of measure are used for `F` ?
+* **C_Q7)** How is the flow-object `F` quantified / Which units of measure are used for `F` ?
    _Example: How is energy production quantified?_eL
-   _Note: **C_Q6** can be obtained as an instance of either of **C_Q1**_
+   _Note: **C_Q7** can be obtained as an instance of either of **C_Q1**_
 
-* **C_Q7)** Does the input and output of flow objects follow mass balance?
+* **C_Q8)** Does the input and output of flow objects follow mass balance?
    _Example: Iron ore and coal input used to produce steel, blast furnace gas, carbon dioxide_
 
-* **C_Q8)** Is output flow required for activity of type 'stock'?
+* **C_Q9)** Is output flow required for activity of type 'stock'?
    _Example: Output of a landfill_
 
 
