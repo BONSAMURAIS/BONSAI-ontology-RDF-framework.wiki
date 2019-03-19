@@ -6,7 +6,7 @@ To identify the entities and concepts that are expected we defined a number of c
 
 ## Example competency questions include: 
 
-### Querying the core `[C]` database alone (noting that the core observations/datapoints are ``flows'':
+### Querying the core `[C]` database alone (noting that the core observations/datapoints are "flows"):
 
 * **C_Q1)** What is the direct input flow of flow-object `F` to activity `A` measured by flow-property `P` in location `L` in the time period `T` under macro-economic scenario `S`?
 
@@ -55,7 +55,7 @@ To identify the entities and concepts that are expected we defined a number of c
 
 * **M_Q2)** What is the additional output flow of flow-object `F` from activity `A` measured by flow-property `P` in location `M` in the time period `T` resulting from a demand of flow-object `G` in location `M` in the time period `U`, all under macro-economic scenario `S`?
 
-  _Example: What is the additional radiative forcing from the atmospheric energy transfer measured by power per area globally in year 2020 resulting from a demand of 100 square meter of office building in Spain in year 2019 under the Business-as-Usual scenario?
+  _Example: What is the additional radiative forcing from the atmospheric energy transfer measured by power per area globally in year 2020 resulting from a demand of 100 square meter of office building in Spain in year 2019 under the Business-as-Usual scenario?_
 
 
 ### Possible and relevant queries, but not related to the core `[NC]`
@@ -74,23 +74,21 @@ To identify the entities and concepts that are expected we defined a number of c
 The competency questions highlight the centrality of two concepts: the **Flow/Flow-Object** (e.g., some steel being produced, some coal being consumed) and the associated **Activity** (the production of steel).
 In product footprinting and LCA models, each activity is a __consequence__ of a specific determining flow (e.g., the activity of steel production is a consequence of the demand for the flow of steel), while some other flows are subordinate (e.g., the consumption of coal and the CO2 emission in steel production).
 
-In particular, we _identified the important terms_ which will be mapped to top-level classes: 
+In particular, we _identified the important terms_ which will be mapped to top-level classes (see also BONSAI [glossary](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary/)): 
 
 * **Activity** is the act of doing within a temporal interval, this includes both human activities (e.g.,  production, consumption, and market activities) and environmental mechanisms (e.g., radiative forcing, deposition, pollination).
 
-* **Stock** is defined as a type of activity where flow objects are stored. 
+* **Stock accumulation** is defined as a type of activity where flow objects are stored (as opposed to "stock" as a balancing item). 
 
 * **Agent** is defined as an entity (person or thing) that performs an activity. An agent has a specific location and the location of the activity is also determined by the agent performing it.
 
-* **Flow** is defined as an entity that is produced or consumed by activities or stored within an activity (stock).
+* **Flow-object** is defined as an entity that is able to be exchanged between two activities, produced or consumed by activities, or stored by a (stock accumulation) activity.
 
-* **Determining Flow** is a specific flow of an activity to deliver its primary function.
-All other output flows are co-produced by or demanded for in that specific activity but do not determine its existence.
-The determining flow is the cause of the activity while all other flows are caused by it.
-Usually a change in the determining flow for an activity will affect the volume of all other flows involved.
+* **Flow** is defined as a specified flow-object that is produced or consumed by a specified activities, exchanged between two specified activities or stored by a specified stock accumulation activity.
 
+* **Determining Flow** is a specific flow of an activity for which a change in demand or supply will affect the activity level (such as its production volume or extent). All other output flows are co-produced by or demanded for in that specific activity but do not determine its existence. The determining flow is the cause of the activity while all other flows are caused by it. Usually a change in the determining flow for an activity will affect the quantity of all other flows involved.
 
-We expect more classes being added for classification reasons (e.g., activty sub-types), but we purposefully restricted our core to as few classes as possible to facilitate data integration and interoperability.
+We expect more classes being added for classification reasons (e.g., activity sub-types), but we purposefully restricted our core to as few classes as possible to facilitate data integration and interoperability.
 
 
 ## Relevant ontologies
